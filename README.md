@@ -33,12 +33,12 @@ Navigate into one of the subfolders (for example `cd bloom/bloom`) and run
 Stencil component starter project. Use the `scripts` defined in
 `bloom/bloom/package.json` (e.g. `npm start`, `npm run test`).
 
-### bloom-foundations
+### v1 &rarr; bloom-foundations-v1
 
 Original token set with comment-rich JSON. Contains utilities such as
 doing style‑dictionary builds.
 
-### bloom-foundations-2
+### bloom-foundations
 
 Newer token package; this repo includes scripts to convert its tokens to the
 W3C DT CG spec.
@@ -53,3 +53,14 @@ files for both foundations packages. Additional utilities should live under
 
 The script `scripts/convert_tokens.py` flattens hierarchical JSON tokens and
 emits a W3C‑compatible format. See that file for usage details.
+
+## References
+
+### Tokens
+
+- [W3C Design Token Community Group](https://www.w3.org/community/design-tokens/)
+- [Figma Tokens Studio - Token Format W3C DTCG](https://docs.tokens.studio/manage-settings/token-format)
+
+### Component Library
+
+- Coming Soon ...
