@@ -1,0 +1,55 @@
+{
+  "z-index-comment": {
+    "$value": "Z-index scale. Named layers prevent stacking context conflicts across micro-frontends \u2014 critical for your 40+ MFE architecture."
+  },
+  "z-index-below": {
+    "$value": "-1",
+    "$type": "dimension",
+    "$description": "Below normal flow \u2014 background decorative elements"
+  },
+  "z-index-base": {
+    "$value": "0",
+    "$type": "dimension",
+    "$description": "Default document flow"
+  },
+  "z-index-raised": {
+    "$value": "1",
+    "$type": "dimension",
+    "$description": "Slightly raised \u2014 card hover lift"
+  },
+  "z-index-dropdown": {
+    "$value": "100",
+    "$type": "dimension",
+    "$description": "Dropdown menus, select popovers"
+  },
+  "z-index-sticky": {
+    "$value": "200",
+    "$type": "dimension",
+    "$description": "Sticky headers, floating toolbars"
+  },
+  "z-index-overlay": {
+    "$value": "300",
+    "$type": "dimension",
+    "$description": "Page overlays, drawer backdrops"
+  },
+  "z-index-modal": {
+    "$value": "400",
+    "$type": "dimension",
+    "$description": "Modal dialogs, full-screen overlays"
+  },
+  "z-index-toast": {
+    "$value": "500",
+    "$type": "dimension",
+    "$description": "Toast notifications \u2014 above modals"
+  },
+  "z-index-tooltip": {
+    "$value": "600",
+    "$type": "dimension",
+    "$description": "Tooltips \u2014 always on top"
+  },
+  "z-index-skip-link": {
+    "$value": "9999",
+    "$type": "dimension",
+    "$description": "Accessibility skip navigation link \u2014 must always be topmost"
+  }
+}

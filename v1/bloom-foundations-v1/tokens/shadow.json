@@ -1,0 +1,81 @@
+{
+  "shadow": {
+    "comment": "Elevation system. Shadows are warm-tinted (pull from ink base) rather than pure black. Color-tinted lift shadows use the raspberry/sea palette for interactive elements.",
+
+    "none": { "value": "none", "comment": "No shadow — flat surfaces" },
+
+    "xs": {
+      "value": "0 1px 2px rgba(28,26,21,0.04)",
+      "comment": "Hair — barely-there lift. Subtle borders on flat surfaces."
+    },
+
+    "sm": {
+      "value": "0 1px 3px rgba(28,26,21,0.06), 0 1px 2px rgba(28,26,21,0.04)",
+      "comment": "Low — default card resting state, input default."
+    },
+
+    "md": {
+      "value": "0 4px 12px rgba(28,26,21,0.08), 0 2px 4px rgba(28,26,21,0.04)",
+      "comment": "Medium — card hover, dropdowns, floating elements."
+    },
+
+    "lg": {
+      "value": "0 8px 24px rgba(28,26,21,0.10), 0 4px 8px rgba(28,26,21,0.05)",
+      "comment": "High — toasts, popovers, context menus."
+    },
+
+    "xl": {
+      "value": "0 16px 40px rgba(28,26,21,0.12), 0 8px 16px rgba(28,26,21,0.06)",
+      "comment": "Highest — modals, dialogs, full-screen overlays."
+    },
+
+    "lift-raspberry": {
+      "value": "0 12px 32px rgba(212,57,107,0.18), 0 4px 8px rgba(28,26,21,0.06)",
+      "comment": "Color-tinted lift — primary button hover, active card hover."
+    },
+
+    "lift-sea": {
+      "value": "0 12px 32px rgba(79,127,184,0.18), 0 4px 8px rgba(28,26,21,0.06)",
+      "comment": "Color-tinted lift — secondary button hover, sea-accented cards."
+    },
+
+    "lift-neutral": {
+      "value": "0 12px 32px rgba(28,26,21,0.12), 0 4px 8px rgba(28,26,21,0.05)",
+      "comment": "Neutral lift — generic card hover without color tint."
+    },
+
+    "inner-pressed": {
+      "value": "inset 0 2px 4px rgba(28,26,21,0.12)",
+      "comment": "Inner shadow — button pressed/active state."
+    },
+
+    "inner-input": {
+      "value": "inset 0 1px 2px rgba(28,26,21,0.06)",
+      "comment": "Subtle inset — input fields at rest."
+    },
+
+    "focus-raspberry": {
+      "value": "0 0 0 3px rgba(212,57,107,0.20)",
+      "comment": "Focus ring glow — primary action focus state. Use with 2px solid raspberry border."
+    },
+
+    "focus-sea": {
+      "value": "0 0 0 3px rgba(79,127,184,0.20)",
+      "comment": "Focus ring glow — secondary action focus state."
+    },
+
+    "semantic": {
+      "comment": "Named semantic shadow tokens for component use",
+
+      "card-rest":     { "value": "{shadow.sm}",             "comment": "Card default resting state" },
+      "card-hover":    { "value": "{shadow.lift-raspberry}", "comment": "Card hover — color-tinted lift" },
+      "button-rest":   { "value": "0 2px 8px rgba(212,57,107,0.30)", "comment": "Primary button resting glow" },
+      "button-hover":  { "value": "0 8px 20px rgba(212,57,107,0.40)", "comment": "Primary button hover glow" },
+      "button-pressed":{ "value": "{shadow.inner-pressed}",  "comment": "Primary button pressed state" },
+      "toast":         { "value": "{shadow.lg}",             "comment": "Toast notification elevation" },
+      "dropdown":      { "value": "{shadow.md}",             "comment": "Dropdown and popover elevation" },
+      "modal":         { "value": "{shadow.xl}",             "comment": "Modal dialog elevation" },
+      "input-focus":   { "value": "{shadow.focus-raspberry}", "comment": "Input focus ring spread" }
+    }
+  }
+}

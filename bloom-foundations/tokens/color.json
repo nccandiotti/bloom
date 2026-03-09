@@ -1,163 +1,570 @@
 {
-  "color": {
-    "raspberry": {
-      "50":  { "value": "#FEF0F4", "comment": "Surface — tinted backgrounds, ghost hover" },
-      "100": { "value": "#FCD9E4", "comment": "Subtle — blush fills, badge backgrounds" },
-      "200": { "value": "#F8A8C1", "comment": "Light — decorative, not for text" },
-      "300": { "value": "#F07BA0", "comment": "Soft — AA Large only on white" },
-      "400": { "value": "#E3527F", "comment": "Muted — AA Large only on white" },
-      "500": { "value": "#D4396B", "comment": "Default — primary buttons, links, focus rings (AA on white)" },
-      "600": { "value": "#B82D58", "comment": "Hover — button hover state (AA on white)" },
-      "700": { "value": "#9A2247", "comment": "Text — colored text on light backgrounds (AAA on white)" },
-      "800": { "value": "#771836", "comment": "Emphasis — high contrast (AAA on white)" },
-      "900": { "value": "#4D0D21", "comment": "Maximum — darkest, AAA on white" }
-    },
-    "sea": {
-      "50":  { "value": "#EEF5FC", "comment": "Surface — info banners, tinted panels" },
-      "100": { "value": "#C7DCF5", "comment": "Subtle — Sea Light, icon backgrounds, chip fills" },
-      "200": { "value": "#9DC0ED", "comment": "Light — decorative, not for text" },
-      "300": { "value": "#7AABE3", "comment": "Soft — AA Large only on white" },
-      "400": { "value": "#6698CC", "comment": "Brand — original Sea token, AA Large on white" },
-      "500": { "value": "#4F7FB8", "comment": "Default — secondary buttons, info badges (AA on white)" },
-      "600": { "value": "#3D659A", "comment": "Hover — secondary button hover (AA on white)" },
-      "700": { "value": "#2D4D7A", "comment": "Text — colored text, underline tab active (AAA on white)" },
-      "800": { "value": "#1E3559", "comment": "Emphasis — high contrast (AAA on white)" },
-      "900": { "value": "#101E36", "comment": "Maximum — darkest, AAA on white" }
-    },
-    "butter": {
-      "50":  { "value": "#FFFBF0", "comment": "Surface — very light warm tint for page sections" },
-      "100": { "value": "#FEF4CC", "comment": "Subtle — warm fills, chip backgrounds" },
-      "200": { "value": "#FAE89A", "comment": "Light — decorative only" },
-      "300": { "value": "#F5DA6A", "comment": "Soft — decorative only, fails on white" },
-      "400": { "value": "#F2D88F", "comment": "Brand — original Butter token, panel backgrounds" },
-      "500": { "value": "#E8C24A", "comment": "Mid — button panel bg, tabs panel bg, AA Large on white" },
-      "600": { "value": "#C8A93A", "comment": "Strong — label text on butter surfaces (AA on white)" },
-      "700": { "value": "#A68A28", "comment": "Text — colored text on light surfaces (AA on white)" },
-      "800": { "value": "#7A6418", "comment": "Emphasis — high contrast (AAA on white)" },
-      "900": { "value": "#4A3C0A", "comment": "Maximum — darkest, AAA on white" }
-    },
-    "tangerine": {
-      "50":  { "value": "#FFF8EE", "comment": "Surface — warning banner backgrounds" },
-      "100": { "value": "#FEEACA", "comment": "Subtle — warning toast icon bg, chip fills" },
-      "200": { "value": "#FDD09A", "comment": "Light — decorative only" },
-      "300": { "value": "#FAB468", "comment": "Soft — decorative only, fails on white" },
-      "400": { "value": "#F49B3E", "comment": "Muted — AA Large only on white" },
-      "500": { "value": "#F08C21", "comment": "Default — accent CTA, warning borders, decorative shapes (AA Large on white)" },
-      "600": { "value": "#D47518", "comment": "Hover — CTA hover state (AA on white)" },
-      "700": { "value": "#B05E10", "comment": "Text — warning text on light surfaces (AA on white)" },
-      "800": { "value": "#864608", "comment": "Emphasis — high contrast (AAA on white)" },
-      "900": { "value": "#542C04", "comment": "Maximum — darkest, AAA on white" }
-    },
-    "matcha": {
-      "50":  { "value": "#F5F7E6", "comment": "Surface — success banner backgrounds" },
-      "100": { "value": "#E6EAB8", "comment": "Subtle — success toast icon bg" },
-      "200": { "value": "#D0D780", "comment": "Light — decorative only" },
-      "300": { "value": "#BCC44E", "comment": "Soft — fails on white" },
-      "400": { "value": "#B4B534", "comment": "Brand — original Matcha token, AA Large on white" },
-      "500": { "value": "#9BA01E", "comment": "Default — success borders, online status dot (AA on white)" },
-      "600": { "value": "#7A8C1A", "comment": "Hover — success button hover (AA on white)" },
-      "700": { "value": "#5C6C12", "comment": "Text — success text on light surfaces (AAA on white)" },
-      "800": { "value": "#3E4C0A", "comment": "Emphasis — high contrast (AAA on white)" },
-      "900": { "value": "#222C04", "comment": "Maximum — darkest, AAA on white" }
-    },
-    "neutral": {
-      "50":  { "value": "#FAF7F2", "comment": "Background — page/app background (cream base)" },
-      "100": { "value": "#F0ECE4", "comment": "Surface — card and panel backgrounds" },
-      "200": { "value": "#DDD8CE", "comment": "Border — default borders, dividers, input outlines" },
-      "300": { "value": "#C2BAB0", "comment": "Subtle border — light dividers" },
-      "400": { "value": "#A09890", "comment": "Muted — placeholder text, disabled labels" },
-      "500": { "value": "#6B6560", "comment": "Secondary text — supporting copy (AA on white)" },
-      "600": { "value": "#524E4A", "comment": "Body text — secondary body (AAA on white)" },
-      "700": { "value": "#3C3834", "comment": "Strong text — headings, labels (AAA on white)" },
-      "800": { "value": "#2A2622", "comment": "Emphasis — near-black (AAA on white)" },
-      "900": { "value": "#1C1A15", "comment": "Ink — primary text, icons, bottom bar (AAA on white)" }
-    },
-
-    "semantic": {
-      "comment": "Semantic tokens — reference primitives, never hardcode hex values here",
-
-      "action": {
-        "default":       { "value": "{color.raspberry.500}", "comment": "Primary interactive color" },
-        "hover":         { "value": "{color.raspberry.600}", "comment": "Primary hover state" },
-        "pressed":       { "value": "{color.raspberry.700}", "comment": "Primary pressed/active state" },
-        "surface":       { "value": "{color.raspberry.50}",  "comment": "Tinted background behind interactive elements" },
-        "subtle":        { "value": "{color.raspberry.100}", "comment": "Chip, badge, and tag fills" },
-        "text":          { "value": "{color.raspberry.700}", "comment": "Colored text on light backgrounds (AAA)" },
-        "focus-ring":    { "value": "{color.raspberry.500}", "comment": "Keyboard focus indicator" }
-      },
-
-      "secondary": {
-        "default":       { "value": "{color.sea.500}", "comment": "Secondary interactive color" },
-        "hover":         { "value": "{color.sea.600}", "comment": "Secondary hover state" },
-        "pressed":       { "value": "{color.sea.700}", "comment": "Secondary pressed state" },
-        "surface":       { "value": "{color.sea.50}",  "comment": "Info/secondary tinted surface" },
-        "subtle":        { "value": "{color.sea.100}", "comment": "Sea Light — icon backgrounds, chip fills" },
-        "text":          { "value": "{color.sea.700}", "comment": "Colored text on light backgrounds (AAA)" }
-      },
-
-      "accent": {
-        "default":       { "value": "{color.tangerine.500}", "comment": "Accent CTA — high energy" },
-        "hover":         { "value": "{color.tangerine.600}", "comment": "Accent CTA hover" },
-        "surface":       { "value": "{color.tangerine.50}",  "comment": "Warning/accent tinted surface" },
-        "subtle":        { "value": "{color.tangerine.100}", "comment": "Warning toast icon bg" },
-        "text":          { "value": "{color.tangerine.700}", "comment": "Warning text on light surfaces (AA)" }
-      },
-
-      "success": {
-        "default":       { "value": "{color.matcha.500}", "comment": "Success state color" },
-        "hover":         { "value": "{color.matcha.600}", "comment": "Success hover" },
-        "surface":       { "value": "{color.matcha.50}",  "comment": "Success banner background" },
-        "subtle":        { "value": "{color.matcha.100}", "comment": "Success toast icon bg" },
-        "text":          { "value": "{color.matcha.700}", "comment": "Success text on light surfaces (AAA)" }
-      },
-
-      "warning": {
-        "default":       { "value": "{color.tangerine.500}", "comment": "Warning state color" },
-        "surface":       { "value": "{color.tangerine.50}",  "comment": "Warning banner background" },
-        "subtle":        { "value": "{color.tangerine.100}", "comment": "Warning toast icon bg" },
-        "text":          { "value": "{color.tangerine.700}", "comment": "Warning text (AA)" }
-      },
-
-      "error": {
-        "default":       { "value": "#F25C5C",               "comment": "Error state — distinct from raspberry primary" },
-        "hover":         { "value": "#D44040",               "comment": "Error hover" },
-        "surface":       { "value": "#FFEEEE",               "comment": "Error banner/toast background" },
-        "subtle":        { "value": "#FFD5D5",               "comment": "Error toast icon bg" },
-        "text":          { "value": "#C73B3B",               "comment": "Error text (AA)" }
-      },
-
-      "bg": {
-        "base":          { "value": "{color.neutral.50}",  "comment": "Page/app background" },
-        "surface":       { "value": "{color.neutral.100}", "comment": "Card and panel backgrounds" },
-        "raised":        { "value": "#FFFFFF",             "comment": "Elevated surfaces — modals, dropdowns" },
-        "overlay":       { "value": "rgba(28,26,21,0.5)",  "comment": "Modal/drawer backdrop" }
-      },
-
-      "border": {
-        "default":       { "value": "{color.neutral.200}", "comment": "Default borders and dividers" },
-        "subtle":        { "value": "{color.neutral.100}", "comment": "Very light dividers" },
-        "strong":        { "value": "{color.neutral.400}", "comment": "Emphasized borders" },
-        "focus":         { "value": "{color.raspberry.500}", "comment": "Focus ring color" }
-      },
-
-      "text": {
-        "default":       { "value": "{color.neutral.900}", "comment": "Primary text" },
-        "secondary":     { "value": "{color.neutral.600}", "comment": "Secondary/supporting text" },
-        "muted":         { "value": "{color.neutral.400}", "comment": "Placeholder, disabled text" },
-        "inverse":       { "value": "{color.neutral.50}",  "comment": "Text on dark backgrounds" },
-        "action":        { "value": "{color.raspberry.700}", "comment": "Colored link/action text (AAA)" },
-        "on-action":     { "value": "#FFFFFF",             "comment": "Text on raspberry backgrounds" },
-        "on-secondary":  { "value": "#FFFFFF",             "comment": "Text on sea backgrounds" },
-        "on-accent":     { "value": "#FFFFFF",             "comment": "Text on tangerine backgrounds" },
-        "on-butter":     { "value": "{color.neutral.900}", "comment": "Text on butter backgrounds" }
-      },
-
-      "warm": {
-        "surface":       { "value": "{color.butter.400}",  "comment": "Butter panel backgrounds" },
-        "subtle":        { "value": "{color.butter.50}",   "comment": "Very light warm tint" },
-        "blush":         { "value": "{color.raspberry.100}", "comment": "Blush surface — accordion headers, type panel" },
-        "blush-mid":     { "value": "#F2C0D0",             "comment": "Mid blush — borders on blush surfaces" }
-      }
-    }
+  "color-raspberry-50": {
+    "$value": "#FEF0F4",
+    "$type": "color",
+    "$description": "Surface \u2014 tinted backgrounds, ghost hover"
+  },
+  "color-raspberry-100": {
+    "$value": "#FCD9E4",
+    "$type": "color",
+    "$description": "Subtle \u2014 blush fills, badge backgrounds"
+  },
+  "color-raspberry-200": {
+    "$value": "#F8A8C1",
+    "$type": "color",
+    "$description": "Light \u2014 decorative, not for text"
+  },
+  "color-raspberry-300": {
+    "$value": "#F07BA0",
+    "$type": "color",
+    "$description": "Soft \u2014 AA Large only on white"
+  },
+  "color-raspberry-400": {
+    "$value": "#E3527F",
+    "$type": "color",
+    "$description": "Muted \u2014 AA Large only on white"
+  },
+  "color-raspberry-500": {
+    "$value": "#D4396B",
+    "$type": "color",
+    "$description": "Default \u2014 primary buttons, links, focus rings (AA on white)"
+  },
+  "color-raspberry-600": {
+    "$value": "#B82D58",
+    "$type": "color",
+    "$description": "Hover \u2014 button hover state (AA on white)"
+  },
+  "color-raspberry-700": {
+    "$value": "#9A2247",
+    "$type": "color",
+    "$description": "Text \u2014 colored text on light backgrounds (AAA on white)"
+  },
+  "color-raspberry-800": {
+    "$value": "#771836",
+    "$type": "color",
+    "$description": "Emphasis \u2014 high contrast (AAA on white)"
+  },
+  "color-raspberry-900": {
+    "$value": "#4D0D21",
+    "$type": "color",
+    "$description": "Maximum \u2014 darkest, AAA on white"
+  },
+  "color-sea-50": {
+    "$value": "#EEF5FC",
+    "$type": "color",
+    "$description": "Surface \u2014 info banners, tinted panels"
+  },
+  "color-sea-100": {
+    "$value": "#C7DCF5",
+    "$type": "color",
+    "$description": "Subtle \u2014 Sea Light, icon backgrounds, chip fills"
+  },
+  "color-sea-200": {
+    "$value": "#9DC0ED",
+    "$type": "color",
+    "$description": "Light \u2014 decorative, not for text"
+  },
+  "color-sea-300": {
+    "$value": "#7AABE3",
+    "$type": "color",
+    "$description": "Soft \u2014 AA Large only on white"
+  },
+  "color-sea-400": {
+    "$value": "#6698CC",
+    "$type": "color",
+    "$description": "Brand \u2014 original Sea token, AA Large on white"
+  },
+  "color-sea-500": {
+    "$value": "#4F7FB8",
+    "$type": "color",
+    "$description": "Default \u2014 secondary buttons, info badges (AA on white)"
+  },
+  "color-sea-600": {
+    "$value": "#3D659A",
+    "$type": "color",
+    "$description": "Hover \u2014 secondary button hover (AA on white)"
+  },
+  "color-sea-700": {
+    "$value": "#2D4D7A",
+    "$type": "color",
+    "$description": "Text \u2014 colored text, underline tab active (AAA on white)"
+  },
+  "color-sea-800": {
+    "$value": "#1E3559",
+    "$type": "color",
+    "$description": "Emphasis \u2014 high contrast (AAA on white)"
+  },
+  "color-sea-900": {
+    "$value": "#101E36",
+    "$type": "color",
+    "$description": "Maximum \u2014 darkest, AAA on white"
+  },
+  "color-butter-50": {
+    "$value": "#FFFBF0",
+    "$type": "color",
+    "$description": "Surface \u2014 very light warm tint for page sections"
+  },
+  "color-butter-100": {
+    "$value": "#FEF4CC",
+    "$type": "color",
+    "$description": "Subtle \u2014 warm fills, chip backgrounds"
+  },
+  "color-butter-200": {
+    "$value": "#FAE89A",
+    "$type": "color",
+    "$description": "Light \u2014 decorative only"
+  },
+  "color-butter-300": {
+    "$value": "#F5DA6A",
+    "$type": "color",
+    "$description": "Soft \u2014 decorative only, fails on white"
+  },
+  "color-butter-400": {
+    "$value": "#F2D88F",
+    "$type": "color",
+    "$description": "Brand \u2014 original Butter token, panel backgrounds"
+  },
+  "color-butter-500": {
+    "$value": "#E8C24A",
+    "$type": "color",
+    "$description": "Mid \u2014 button panel bg, tabs panel bg, AA Large on white"
+  },
+  "color-butter-600": {
+    "$value": "#C8A93A",
+    "$type": "color",
+    "$description": "Strong \u2014 label text on butter surfaces (AA on white)"
+  },
+  "color-butter-700": {
+    "$value": "#A68A28",
+    "$type": "color",
+    "$description": "Text \u2014 colored text on light surfaces (AA on white)"
+  },
+  "color-butter-800": {
+    "$value": "#7A6418",
+    "$type": "color",
+    "$description": "Emphasis \u2014 high contrast (AAA on white)"
+  },
+  "color-butter-900": {
+    "$value": "#4A3C0A",
+    "$type": "color",
+    "$description": "Maximum \u2014 darkest, AAA on white"
+  },
+  "color-tangerine-50": {
+    "$value": "#FFF8EE",
+    "$type": "color",
+    "$description": "Surface \u2014 warning banner backgrounds"
+  },
+  "color-tangerine-100": {
+    "$value": "#FEEACA",
+    "$type": "color",
+    "$description": "Subtle \u2014 warning toast icon bg, chip fills"
+  },
+  "color-tangerine-200": {
+    "$value": "#FDD09A",
+    "$type": "color",
+    "$description": "Light \u2014 decorative only"
+  },
+  "color-tangerine-300": {
+    "$value": "#FAB468",
+    "$type": "color",
+    "$description": "Soft \u2014 decorative only, fails on white"
+  },
+  "color-tangerine-400": {
+    "$value": "#F49B3E",
+    "$type": "color",
+    "$description": "Muted \u2014 AA Large only on white"
+  },
+  "color-tangerine-500": {
+    "$value": "#F08C21",
+    "$type": "color",
+    "$description": "Default \u2014 accent CTA, warning borders, decorative shapes (AA Large on white)"
+  },
+  "color-tangerine-600": {
+    "$value": "#D47518",
+    "$type": "color",
+    "$description": "Hover \u2014 CTA hover state (AA on white)"
+  },
+  "color-tangerine-700": {
+    "$value": "#B05E10",
+    "$type": "color",
+    "$description": "Text \u2014 warning text on light surfaces (AA on white)"
+  },
+  "color-tangerine-800": {
+    "$value": "#864608",
+    "$type": "color",
+    "$description": "Emphasis \u2014 high contrast (AAA on white)"
+  },
+  "color-tangerine-900": {
+    "$value": "#542C04",
+    "$type": "color",
+    "$description": "Maximum \u2014 darkest, AAA on white"
+  },
+  "color-matcha-50": {
+    "$value": "#F5F7E6",
+    "$type": "color",
+    "$description": "Surface \u2014 success banner backgrounds"
+  },
+  "color-matcha-100": {
+    "$value": "#E6EAB8",
+    "$type": "color",
+    "$description": "Subtle \u2014 success toast icon bg"
+  },
+  "color-matcha-200": {
+    "$value": "#D0D780",
+    "$type": "color",
+    "$description": "Light \u2014 decorative only"
+  },
+  "color-matcha-300": {
+    "$value": "#BCC44E",
+    "$type": "color",
+    "$description": "Soft \u2014 fails on white"
+  },
+  "color-matcha-400": {
+    "$value": "#B4B534",
+    "$type": "color",
+    "$description": "Brand \u2014 original Matcha token, AA Large on white"
+  },
+  "color-matcha-500": {
+    "$value": "#9BA01E",
+    "$type": "color",
+    "$description": "Default \u2014 success borders, online status dot (AA on white)"
+  },
+  "color-matcha-600": {
+    "$value": "#7A8C1A",
+    "$type": "color",
+    "$description": "Hover \u2014 success button hover (AA on white)"
+  },
+  "color-matcha-700": {
+    "$value": "#5C6C12",
+    "$type": "color",
+    "$description": "Text \u2014 success text on light surfaces (AAA on white)"
+  },
+  "color-matcha-800": {
+    "$value": "#3E4C0A",
+    "$type": "color",
+    "$description": "Emphasis \u2014 high contrast (AAA on white)"
+  },
+  "color-matcha-900": {
+    "$value": "#222C04",
+    "$type": "color",
+    "$description": "Maximum \u2014 darkest, AAA on white"
+  },
+  "color-neutral-50": {
+    "$value": "#FAF7F2",
+    "$type": "color",
+    "$description": "Background \u2014 page/app background (cream base)"
+  },
+  "color-neutral-100": {
+    "$value": "#F0ECE4",
+    "$type": "color",
+    "$description": "Surface \u2014 card and panel backgrounds"
+  },
+  "color-neutral-200": {
+    "$value": "#DDD8CE",
+    "$type": "color",
+    "$description": "Border \u2014 default borders, dividers, input outlines"
+  },
+  "color-neutral-300": {
+    "$value": "#C2BAB0",
+    "$type": "color",
+    "$description": "Subtle border \u2014 light dividers"
+  },
+  "color-neutral-400": {
+    "$value": "#A09890",
+    "$type": "color",
+    "$description": "Muted \u2014 placeholder text, disabled labels"
+  },
+  "color-neutral-500": {
+    "$value": "#6B6560",
+    "$type": "color",
+    "$description": "Secondary text \u2014 supporting copy (AA on white)"
+  },
+  "color-neutral-600": {
+    "$value": "#524E4A",
+    "$type": "color",
+    "$description": "Body text \u2014 secondary body (AAA on white)"
+  },
+  "color-neutral-700": {
+    "$value": "#3C3834",
+    "$type": "color",
+    "$description": "Strong text \u2014 headings, labels (AAA on white)"
+  },
+  "color-neutral-800": {
+    "$value": "#2A2622",
+    "$type": "color",
+    "$description": "Emphasis \u2014 near-black (AAA on white)"
+  },
+  "color-neutral-900": {
+    "$value": "#1C1A15",
+    "$type": "color",
+    "$description": "Ink \u2014 primary text, icons, bottom bar (AAA on white)"
+  },
+  "color-semantic-comment": {
+    "$value": "Semantic tokens \u2014 reference primitives, never hardcode hex values here"
+  },
+  "color-semantic-action-default": {
+    "$value": "{color.raspberry.500}",
+    "$type": "dimension",
+    "$description": "Primary interactive color"
+  },
+  "color-semantic-action-hover": {
+    "$value": "{color.raspberry.600}",
+    "$type": "dimension",
+    "$description": "Primary hover state"
+  },
+  "color-semantic-action-pressed": {
+    "$value": "{color.raspberry.700}",
+    "$type": "dimension",
+    "$description": "Primary pressed/active state"
+  },
+  "color-semantic-action-surface": {
+    "$value": "{color.raspberry.50}",
+    "$type": "dimension",
+    "$description": "Tinted background behind interactive elements"
+  },
+  "color-semantic-action-subtle": {
+    "$value": "{color.raspberry.100}",
+    "$type": "dimension",
+    "$description": "Chip, badge, and tag fills"
+  },
+  "color-semantic-action-text": {
+    "$value": "{color.raspberry.700}",
+    "$type": "dimension",
+    "$description": "Colored text on light backgrounds (AAA)"
+  },
+  "color-semantic-action-focus-ring": {
+    "$value": "{color.raspberry.500}",
+    "$type": "dimension",
+    "$description": "Keyboard focus indicator"
+  },
+  "color-semantic-secondary-default": {
+    "$value": "{color.sea.500}",
+    "$type": "dimension",
+    "$description": "Secondary interactive color"
+  },
+  "color-semantic-secondary-hover": {
+    "$value": "{color.sea.600}",
+    "$type": "dimension",
+    "$description": "Secondary hover state"
+  },
+  "color-semantic-secondary-pressed": {
+    "$value": "{color.sea.700}",
+    "$type": "dimension",
+    "$description": "Secondary pressed state"
+  },
+  "color-semantic-secondary-surface": {
+    "$value": "{color.sea.50}",
+    "$type": "dimension",
+    "$description": "Info/secondary tinted surface"
+  },
+  "color-semantic-secondary-subtle": {
+    "$value": "{color.sea.100}",
+    "$type": "dimension",
+    "$description": "Sea Light \u2014 icon backgrounds, chip fills"
+  },
+  "color-semantic-secondary-text": {
+    "$value": "{color.sea.700}",
+    "$type": "dimension",
+    "$description": "Colored text on light backgrounds (AAA)"
+  },
+  "color-semantic-accent-default": {
+    "$value": "{color.tangerine.500}",
+    "$type": "dimension",
+    "$description": "Accent CTA \u2014 high energy"
+  },
+  "color-semantic-accent-hover": {
+    "$value": "{color.tangerine.600}",
+    "$type": "dimension",
+    "$description": "Accent CTA hover"
+  },
+  "color-semantic-accent-surface": {
+    "$value": "{color.tangerine.50}",
+    "$type": "dimension",
+    "$description": "Warning/accent tinted surface"
+  },
+  "color-semantic-accent-subtle": {
+    "$value": "{color.tangerine.100}",
+    "$type": "dimension",
+    "$description": "Warning toast icon bg"
+  },
+  "color-semantic-accent-text": {
+    "$value": "{color.tangerine.700}",
+    "$type": "dimension",
+    "$description": "Warning text on light surfaces (AA)"
+  },
+  "color-semantic-success-default": {
+    "$value": "{color.matcha.500}",
+    "$type": "dimension",
+    "$description": "Success state color"
+  },
+  "color-semantic-success-hover": {
+    "$value": "{color.matcha.600}",
+    "$type": "dimension",
+    "$description": "Success hover"
+  },
+  "color-semantic-success-surface": {
+    "$value": "{color.matcha.50}",
+    "$type": "dimension",
+    "$description": "Success banner background"
+  },
+  "color-semantic-success-subtle": {
+    "$value": "{color.matcha.100}",
+    "$type": "dimension",
+    "$description": "Success toast icon bg"
+  },
+  "color-semantic-success-text": {
+    "$value": "{color.matcha.700}",
+    "$type": "dimension",
+    "$description": "Success text on light surfaces (AAA)"
+  },
+  "color-semantic-warning-default": {
+    "$value": "{color.tangerine.500}",
+    "$type": "dimension",
+    "$description": "Warning state color"
+  },
+  "color-semantic-warning-surface": {
+    "$value": "{color.tangerine.50}",
+    "$type": "dimension",
+    "$description": "Warning banner background"
+  },
+  "color-semantic-warning-subtle": {
+    "$value": "{color.tangerine.100}",
+    "$type": "dimension",
+    "$description": "Warning toast icon bg"
+  },
+  "color-semantic-warning-text": {
+    "$value": "{color.tangerine.700}",
+    "$type": "dimension",
+    "$description": "Warning text (AA)"
+  },
+  "color-semantic-error-default": {
+    "$value": "#F25C5C",
+    "$type": "color",
+    "$description": "Error state \u2014 distinct from raspberry primary"
+  },
+  "color-semantic-error-hover": {
+    "$value": "#D44040",
+    "$type": "color",
+    "$description": "Error hover"
+  },
+  "color-semantic-error-surface": {
+    "$value": "#FFEEEE",
+    "$type": "color",
+    "$description": "Error banner/toast background"
+  },
+  "color-semantic-error-subtle": {
+    "$value": "#FFD5D5",
+    "$type": "color",
+    "$description": "Error toast icon bg"
+  },
+  "color-semantic-error-text": {
+    "$value": "#C73B3B",
+    "$type": "color",
+    "$description": "Error text (AA)"
+  },
+  "color-semantic-bg-base": {
+    "$value": "{color.neutral.50}",
+    "$type": "dimension",
+    "$description": "Page/app background"
+  },
+  "color-semantic-bg-surface": {
+    "$value": "{color.neutral.100}",
+    "$type": "dimension",
+    "$description": "Card and panel backgrounds"
+  },
+  "color-semantic-bg-raised": {
+    "$value": "#FFFFFF",
+    "$type": "color",
+    "$description": "Elevated surfaces \u2014 modals, dropdowns"
+  },
+  "color-semantic-bg-overlay": {
+    "$value": "rgba(28,26,21,0.5)",
+    "$type": "color",
+    "$description": "Modal/drawer backdrop"
+  },
+  "color-semantic-border-default": {
+    "$value": "{color.neutral.200}",
+    "$type": "dimension",
+    "$description": "Default borders and dividers"
+  },
+  "color-semantic-border-subtle": {
+    "$value": "{color.neutral.100}",
+    "$type": "dimension",
+    "$description": "Very light dividers"
+  },
+  "color-semantic-border-strong": {
+    "$value": "{color.neutral.400}",
+    "$type": "dimension",
+    "$description": "Emphasized borders"
+  },
+  "color-semantic-border-focus": {
+    "$value": "{color.raspberry.500}",
+    "$type": "dimension",
+    "$description": "Focus ring color"
+  },
+  "color-semantic-text-default": {
+    "$value": "{color.neutral.900}",
+    "$type": "dimension",
+    "$description": "Primary text"
+  },
+  "color-semantic-text-secondary": {
+    "$value": "{color.neutral.600}",
+    "$type": "dimension",
+    "$description": "Secondary/supporting text"
+  },
+  "color-semantic-text-muted": {
+    "$value": "{color.neutral.400}",
+    "$type": "dimension",
+    "$description": "Placeholder, disabled text"
+  },
+  "color-semantic-text-inverse": {
+    "$value": "{color.neutral.50}",
+    "$type": "dimension",
+    "$description": "Text on dark backgrounds"
+  },
+  "color-semantic-text-action": {
+    "$value": "{color.raspberry.700}",
+    "$type": "dimension",
+    "$description": "Colored link/action text (AAA)"
+  },
+  "color-semantic-text-on-action": {
+    "$value": "#FFFFFF",
+    "$type": "color",
+    "$description": "Text on raspberry backgrounds"
+  },
+  "color-semantic-text-on-secondary": {
+    "$value": "#FFFFFF",
+    "$type": "color",
+    "$description": "Text on sea backgrounds"
+  },
+  "color-semantic-text-on-accent": {
+    "$value": "#FFFFFF",
+    "$type": "color",
+    "$description": "Text on tangerine backgrounds"
+  },
+  "color-semantic-text-on-butter": {
+    "$value": "{color.neutral.900}",
+    "$type": "dimension",
+    "$description": "Text on butter backgrounds"
+  },
+  "color-semantic-warm-surface": {
+    "$value": "{color.butter.400}",
+    "$type": "dimension",
+    "$description": "Butter panel backgrounds"
+  },
+  "color-semantic-warm-subtle": {
+    "$value": "{color.butter.50}",
+    "$type": "dimension",
+    "$description": "Very light warm tint"
+  },
+  "color-semantic-warm-blush": {
+    "$value": "{color.raspberry.100}",
+    "$type": "dimension",
+    "$description": "Blush surface \u2014 accordion headers, type panel"
+  },
+  "color-semantic-warm-blush-mid": {
+    "$value": "#F2C0D0",
+    "$type": "color",
+    "$description": "Mid blush \u2014 borders on blush surfaces"
   }
 }

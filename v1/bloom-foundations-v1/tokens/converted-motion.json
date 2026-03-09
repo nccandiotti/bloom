@@ -1,0 +1,244 @@
+{
+  "motion-comment": {
+    "$value": "Motion system. Bloom DS uses spring-based easing for interactive elements to give a warm, physical feel. Linear/ease-out for utilitarian transitions."
+  },
+  "motion-duration-instant": {
+    "$value": "0ms",
+    "$type": "dimension",
+    "$description": "No transition \u2014 state changes that should feel immediate"
+  },
+  "motion-duration-fast": {
+    "$value": "100ms",
+    "$type": "dimension",
+    "$description": "Micro \u2014 hover color changes, opacity flickers"
+  },
+  "motion-duration-quick": {
+    "$value": "150ms",
+    "$type": "dimension",
+    "$description": "Quick \u2014 button state changes, toggle"
+  },
+  "motion-duration-normal": {
+    "$value": "200ms",
+    "$type": "dimension",
+    "$description": "Default \u2014 most UI transitions"
+  },
+  "motion-duration-moderate": {
+    "$value": "250ms",
+    "$type": "dimension",
+    "$description": "Moderate \u2014 card hover lift, tab switches"
+  },
+  "motion-duration-slow": {
+    "$value": "350ms",
+    "$type": "dimension",
+    "$description": "Deliberate \u2014 modals entering, drawers"
+  },
+  "motion-duration-slower": {
+    "$value": "400ms",
+    "$type": "dimension",
+    "$description": "Slow \u2014 toast entrance animation"
+  },
+  "motion-duration-crawl": {
+    "$value": "500ms",
+    "$type": "dimension",
+    "$description": "Very slow \u2014 page transitions, skeleton shimmer"
+  },
+  "motion-easing-linear": {
+    "$value": "linear",
+    "$type": "dimension",
+    "$description": "No easing \u2014 progress bars, shimmer"
+  },
+  "motion-easing-ease-in": {
+    "$value": "cubic-bezier(0.4, 0, 1, 1)",
+    "$type": "dimension",
+    "$description": "Accelerate \u2014 elements exiting"
+  },
+  "motion-easing-ease-out": {
+    "$value": "cubic-bezier(0, 0, 0.2, 1)",
+    "$type": "dimension",
+    "$description": "Decelerate \u2014 elements entering"
+  },
+  "motion-easing-ease-in-out": {
+    "$value": "cubic-bezier(0.4, 0, 0.2, 1)",
+    "$type": "dimension",
+    "$description": "Standard \u2014 generic smooth transitions"
+  },
+  "motion-easing-spring": {
+    "$value": "cubic-bezier(0.34, 1.56, 0.64, 1)",
+    "$type": "dimension",
+    "$description": "Spring \u2014 buttons, cards, interactive hover. Slight overshoot for physical feel."
+  },
+  "motion-easing-spring-soft": {
+    "$value": "cubic-bezier(0.34, 1.20, 0.64, 1)",
+    "$type": "dimension",
+    "$description": "Soft spring \u2014 cards, panels. Less overshoot than full spring."
+  },
+  "motion-easing-spring-snappy": {
+    "$value": "cubic-bezier(0.34, 1.80, 0.64, 1)",
+    "$type": "dimension",
+    "$description": "Snappy spring \u2014 icon buttons, small elements. More bounce."
+  },
+  "motion-easing-bounce": {
+    "$value": "cubic-bezier(0.68, -0.55, 0.27, 1.55)",
+    "$type": "dimension",
+    "$description": "Bounce \u2014 decorative motion, celebration states"
+  },
+  "motion-semantic-comment": {
+    "$value": "Named semantic motion tokens \u2014 use these in components"
+  },
+  "motion-semantic-button-hover-duration": {
+    "$value": "{motion.duration.quick}",
+    "$type": "dimension"
+  },
+  "motion-semantic-button-hover-easing": {
+    "$value": "{motion.easing.spring}",
+    "$type": "dimension"
+  },
+  "motion-semantic-button-hover-comment": {
+    "$value": "Button lift on hover \u2014 translateY(-2px) with spring"
+  },
+  "motion-semantic-button-press-duration": {
+    "$value": "{motion.duration.fast}",
+    "$type": "dimension"
+  },
+  "motion-semantic-button-press-easing": {
+    "$value": "{motion.easing.ease-in}",
+    "$type": "dimension"
+  },
+  "motion-semantic-button-press-comment": {
+    "$value": "Button press \u2014 fast snap back down"
+  },
+  "motion-semantic-card-hover-duration": {
+    "$value": "{motion.duration.moderate}",
+    "$type": "dimension"
+  },
+  "motion-semantic-card-hover-easing": {
+    "$value": "{motion.easing.spring-soft}",
+    "$type": "dimension"
+  },
+  "motion-semantic-card-hover-comment": {
+    "$value": "Card lift on hover \u2014 translateY(-4px) with soft spring"
+  },
+  "motion-semantic-toast-enter-duration": {
+    "$value": "{motion.duration.slower}",
+    "$type": "dimension"
+  },
+  "motion-semantic-toast-enter-easing": {
+    "$value": "{motion.easing.spring}",
+    "$type": "dimension"
+  },
+  "motion-semantic-toast-enter-comment": {
+    "$value": "Toast entrance \u2014 translateY(12px) + scale(0.96) \u2192 rest"
+  },
+  "motion-semantic-toast-exit-duration": {
+    "$value": "{motion.duration.normal}",
+    "$type": "dimension"
+  },
+  "motion-semantic-toast-exit-easing": {
+    "$value": "{motion.easing.ease-in}",
+    "$type": "dimension"
+  },
+  "motion-semantic-toast-exit-comment": {
+    "$value": "Toast dismissal \u2014 fade + translate up"
+  },
+  "motion-semantic-modal-enter-duration": {
+    "$value": "{motion.duration.slow}",
+    "$type": "dimension"
+  },
+  "motion-semantic-modal-enter-easing": {
+    "$value": "{motion.easing.spring-soft}",
+    "$type": "dimension"
+  },
+  "motion-semantic-modal-enter-comment": {
+    "$value": "Modal entrance \u2014 scale(0.96) + fade"
+  },
+  "motion-semantic-modal-exit-duration": {
+    "$value": "{motion.duration.normal}",
+    "$type": "dimension"
+  },
+  "motion-semantic-modal-exit-easing": {
+    "$value": "{motion.easing.ease-in}",
+    "$type": "dimension"
+  },
+  "motion-semantic-modal-exit-comment": {
+    "$value": "Modal exit \u2014 scale(0.96) + fade"
+  },
+  "motion-semantic-accordion-duration": {
+    "$value": "{motion.duration.normal}",
+    "$type": "dimension"
+  },
+  "motion-semantic-accordion-easing": {
+    "$value": "{motion.easing.ease-in-out}",
+    "$type": "dimension"
+  },
+  "motion-semantic-accordion-comment": {
+    "$value": "Accordion expand/collapse \u2014 height transition"
+  },
+  "motion-semantic-toggle-duration": {
+    "$value": "{motion.duration.quick}",
+    "$type": "dimension"
+  },
+  "motion-semantic-toggle-easing": {
+    "$value": "{motion.easing.spring}",
+    "$type": "dimension"
+  },
+  "motion-semantic-toggle-comment": {
+    "$value": "Toggle thumb slide + background color change"
+  },
+  "motion-semantic-tab-switch-duration": {
+    "$value": "{motion.duration.moderate}",
+    "$type": "dimension"
+  },
+  "motion-semantic-tab-switch-easing": {
+    "$value": "{motion.easing.ease-out}",
+    "$type": "dimension"
+  },
+  "motion-semantic-tab-switch-comment": {
+    "$value": "Tab active indicator slide"
+  },
+  "motion-semantic-focus-ring-duration": {
+    "$value": "{motion.duration.quick}",
+    "$type": "dimension"
+  },
+  "motion-semantic-focus-ring-easing": {
+    "$value": "{motion.easing.ease-out}",
+    "$type": "dimension"
+  },
+  "motion-semantic-focus-ring-comment": {
+    "$value": "Focus ring appearance"
+  },
+  "motion-semantic-icon-hover-duration": {
+    "$value": "{motion.duration.quick}",
+    "$type": "dimension"
+  },
+  "motion-semantic-icon-hover-easing": {
+    "$value": "{motion.easing.spring-snappy}",
+    "$type": "dimension"
+  },
+  "motion-semantic-icon-hover-comment": {
+    "$value": "Icon button hover \u2014 slight rotate + lift"
+  },
+  "motion-semantic-skeleton-duration": {
+    "$value": "1500ms",
+    "$type": "dimension"
+  },
+  "motion-semantic-skeleton-easing": {
+    "$value": "{motion.easing.linear}",
+    "$type": "dimension"
+  },
+  "motion-semantic-skeleton-comment": {
+    "$value": "Skeleton loading shimmer \u2014 infinite loop"
+  },
+  "motion-reduce-motion-comment": {
+    "$value": "Respect prefers-reduced-motion. When enabled, replace spring/bounce with instant or fast linear transitions."
+  },
+  "motion-reduce-motion-duration-override": {
+    "$value": "{motion.duration.fast}",
+    "$type": "dimension",
+    "$description": "Max duration when reduced motion is preferred"
+  },
+  "motion-reduce-motion-easing-override": {
+    "$value": "{motion.easing.linear}",
+    "$type": "dimension",
+    "$description": "Easing override \u2014 no spring or bounce"
+  }
+}

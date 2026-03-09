@@ -1,39 +1,148 @@
 {
-  "radius": {
-    "comment": "Border radius scale — from your coversheet spec. Rounded and warm to match the system personality.",
-
-    "none":  { "value": "0px",      "comment": "Square — no rounding" },
-    "xs":    { "value": "2px",      "comment": "Micro — very subtle rounding on small elements" },
-    "sm":    { "value": "4px",      "comment": "Small — compact elements, code blocks" },
-    "md":    { "value": "8px",      "comment": "Medium — checkboxes, tags, small chips" },
-    "lg":    { "value": "14px",     "comment": "Large — inputs, dropdowns, small cards" },
-    "xl":    { "value": "20px",     "comment": "XL — panels, toasts, modals" },
-    "2xl":   { "value": "28px",     "comment": "2XL — cards, large containers" },
-    "3xl":   { "value": "40px",     "comment": "3XL — decorative shapes, large pill-adjacent" },
-    "full":  { "value": "9999px",   "comment": "Pill — buttons, badges, chips, toggles" },
-
-    "semantic": {
-      "comment": "Named semantic radius tokens — use these in components, not raw scale",
-
-      "button":       { "value": "{radius.full}",  "comment": "All button variants — pill shape" },
-      "badge":        { "value": "{radius.full}",  "comment": "Badge and chip — pill shape" },
-      "toggle":       { "value": "{radius.full}",  "comment": "Toggle track and thumb" },
-      "input":        { "value": "{radius.lg}",    "comment": "Text inputs, selects, textareas — 14px" },
-      "card":         { "value": "{radius.2xl}",   "comment": "Card component — 28px" },
-      "panel":        { "value": "{radius.xl}",    "comment": "Panels, spec sections — 20px" },
-      "toast":        { "value": "{radius.xl}",    "comment": "Toast notification — 20px" },
-      "modal":        { "value": "{radius.xl}",    "comment": "Modal dialog — 20px" },
-      "dropdown":     { "value": "{radius.lg}",    "comment": "Dropdown menu container — 14px" },
-      "tooltip":      { "value": "{radius.md}",    "comment": "Tooltip — 8px" },
-      "avatar":       { "value": "{radius.full}",  "comment": "Avatar — always circular" },
-      "avatar-icon":  { "value": "{radius.lg}",    "comment": "Avatar status indicator container" },
-      "icon-button":  { "value": "{radius.md}",    "comment": "Square icon button — 8px" },
-      "checkbox":     { "value": "{radius.md}",    "comment": "Checkbox — 5px (slightly less than md)" },
-      "accordion":    { "value": "{radius.lg}",    "comment": "Accordion item — 12px" },
-      "tab-pill":     { "value": "{radius.lg}",    "comment": "Pill tab variant active state — 9px" },
-      "tab-bar":      { "value": "{radius.lg}",    "comment": "Pill tab container — 12px" },
-      "color-swatch": { "value": "{radius.lg}",    "comment": "Color swatch in token docs — 14px" },
-      "frame":        { "value": "{radius.2xl}",   "comment": "Top-level frame/page container — 24px" }
-    }
+  "radius-comment": {
+    "$value": "Border radius scale \u2014 from your coversheet spec. Rounded and warm to match the system personality."
+  },
+  "radius-none": {
+    "$value": "0px",
+    "$type": "dimension",
+    "$description": "Square \u2014 no rounding"
+  },
+  "radius-xs": {
+    "$value": "2px",
+    "$type": "dimension",
+    "$description": "Micro \u2014 very subtle rounding on small elements"
+  },
+  "radius-sm": {
+    "$value": "4px",
+    "$type": "dimension",
+    "$description": "Small \u2014 compact elements, code blocks"
+  },
+  "radius-md": {
+    "$value": "8px",
+    "$type": "dimension",
+    "$description": "Medium \u2014 checkboxes, tags, small chips"
+  },
+  "radius-lg": {
+    "$value": "14px",
+    "$type": "dimension",
+    "$description": "Large \u2014 inputs, dropdowns, small cards"
+  },
+  "radius-xl": {
+    "$value": "20px",
+    "$type": "dimension",
+    "$description": "XL \u2014 panels, toasts, modals"
+  },
+  "radius-2xl": {
+    "$value": "28px",
+    "$type": "dimension",
+    "$description": "2XL \u2014 cards, large containers"
+  },
+  "radius-3xl": {
+    "$value": "40px",
+    "$type": "dimension",
+    "$description": "3XL \u2014 decorative shapes, large pill-adjacent"
+  },
+  "radius-full": {
+    "$value": "9999px",
+    "$type": "dimension",
+    "$description": "Pill \u2014 buttons, badges, chips, toggles"
+  },
+  "radius-semantic-comment": {
+    "$value": "Named semantic radius tokens \u2014 use these in components, not raw scale"
+  },
+  "radius-semantic-button": {
+    "$value": "{radius.full}",
+    "$type": "dimension",
+    "$description": "All button variants \u2014 pill shape"
+  },
+  "radius-semantic-badge": {
+    "$value": "{radius.full}",
+    "$type": "dimension",
+    "$description": "Badge and chip \u2014 pill shape"
+  },
+  "radius-semantic-toggle": {
+    "$value": "{radius.full}",
+    "$type": "dimension",
+    "$description": "Toggle track and thumb"
+  },
+  "radius-semantic-input": {
+    "$value": "{radius.lg}",
+    "$type": "dimension",
+    "$description": "Text inputs, selects, textareas \u2014 14px"
+  },
+  "radius-semantic-card": {
+    "$value": "{radius.2xl}",
+    "$type": "dimension",
+    "$description": "Card component \u2014 28px"
+  },
+  "radius-semantic-panel": {
+    "$value": "{radius.xl}",
+    "$type": "dimension",
+    "$description": "Panels, spec sections \u2014 20px"
+  },
+  "radius-semantic-toast": {
+    "$value": "{radius.xl}",
+    "$type": "dimension",
+    "$description": "Toast notification \u2014 20px"
+  },
+  "radius-semantic-modal": {
+    "$value": "{radius.xl}",
+    "$type": "dimension",
+    "$description": "Modal dialog \u2014 20px"
+  },
+  "radius-semantic-dropdown": {
+    "$value": "{radius.lg}",
+    "$type": "dimension",
+    "$description": "Dropdown menu container \u2014 14px"
+  },
+  "radius-semantic-tooltip": {
+    "$value": "{radius.md}",
+    "$type": "dimension",
+    "$description": "Tooltip \u2014 8px"
+  },
+  "radius-semantic-avatar": {
+    "$value": "{radius.full}",
+    "$type": "dimension",
+    "$description": "Avatar \u2014 always circular"
+  },
+  "radius-semantic-avatar-icon": {
+    "$value": "{radius.lg}",
+    "$type": "dimension",
+    "$description": "Avatar status indicator container"
+  },
+  "radius-semantic-icon-button": {
+    "$value": "{radius.md}",
+    "$type": "dimension",
+    "$description": "Square icon button \u2014 8px"
+  },
+  "radius-semantic-checkbox": {
+    "$value": "{radius.md}",
+    "$type": "dimension",
+    "$description": "Checkbox \u2014 5px (slightly less than md)"
+  },
+  "radius-semantic-accordion": {
+    "$value": "{radius.lg}",
+    "$type": "dimension",
+    "$description": "Accordion item \u2014 12px"
+  },
+  "radius-semantic-tab-pill": {
+    "$value": "{radius.lg}",
+    "$type": "dimension",
+    "$description": "Pill tab variant active state \u2014 9px"
+  },
+  "radius-semantic-tab-bar": {
+    "$value": "{radius.lg}",
+    "$type": "dimension",
+    "$description": "Pill tab container \u2014 12px"
+  },
+  "radius-semantic-color-swatch": {
+    "$value": "{radius.lg}",
+    "$type": "dimension",
+    "$description": "Color swatch in token docs \u2014 14px"
+  },
+  "radius-semantic-frame": {
+    "$value": "{radius.2xl}",
+    "$type": "dimension",
+    "$description": "Top-level frame/page container \u2014 24px"
   }
 }

@@ -1,0 +1,487 @@
+{
+  "font-family-display": {
+    "$value": "'Fraunces', Georgia, serif",
+    "$type": "dimension",
+    "$description": "Display typeface \u2014 used for headings, large numbers, logotype. Optical size range 9-144."
+  },
+  "font-family-body": {
+    "$value": "'DM Sans', system-ui, -apple-system, sans-serif",
+    "$type": "dimension",
+    "$description": "Body typeface \u2014 used for all UI text, labels, body copy."
+  },
+  "font-family-mono": {
+    "$value": "'Courier New', 'Courier', monospace",
+    "$type": "dimension",
+    "$description": "Monospace \u2014 used for hex values, code snippets, token names."
+  },
+  "font-weight-light": {
+    "$value": "300",
+    "$type": "dimension",
+    "$description": "Display italic / Fraunces light italic"
+  },
+  "font-weight-regular": {
+    "$value": "400",
+    "$type": "dimension",
+    "$description": "Body copy default"
+  },
+  "font-weight-medium": {
+    "$value": "500",
+    "$type": "dimension",
+    "$description": "Slightly emphasized body text"
+  },
+  "font-weight-semibold": {
+    "$value": "600",
+    "$type": "dimension",
+    "$description": "Labels, overlines, button text"
+  },
+  "font-weight-bold": {
+    "$value": "700",
+    "$type": "dimension",
+    "$description": "Strong emphasis \u2014 reserved"
+  },
+  "font-weight-black": {
+    "$value": "900",
+    "$type": "dimension",
+    "$description": "Display headings \u2014 Fraunces 900"
+  },
+  "font-size-comment": {
+    "$value": "Base unit: 16px. Scale uses a 1.25 (Major Third) ratio."
+  },
+  "font-size-2xs": {
+    "$value": "10px",
+    "$type": "dimension",
+    "$description": "Micro labels, badges, overlines"
+  },
+  "font-size-xs": {
+    "$value": "11px",
+    "$type": "dimension",
+    "$description": "Caption, helper text, annotation"
+  },
+  "font-size-sm": {
+    "$value": "12px",
+    "$type": "dimension",
+    "$description": "Small body, secondary labels"
+  },
+  "font-size-md": {
+    "$value": "13px",
+    "$type": "dimension",
+    "$description": "Default UI text \u2014 buttons, inputs, descriptions"
+  },
+  "font-size-base": {
+    "$value": "14px",
+    "$type": "dimension",
+    "$description": "Primary body text"
+  },
+  "font-size-lg": {
+    "$value": "16px",
+    "$type": "dimension",
+    "$description": "Large body, lead copy"
+  },
+  "font-size-xl": {
+    "$value": "20px",
+    "$type": "dimension",
+    "$description": "Small display / subtitle"
+  },
+  "font-size-2xl": {
+    "$value": "24px",
+    "$type": "dimension",
+    "$description": "Section heading"
+  },
+  "font-size-3xl": {
+    "$value": "30px",
+    "$type": "dimension",
+    "$description": "Page heading"
+  },
+  "font-size-4xl": {
+    "$value": "36px",
+    "$type": "dimension",
+    "$description": "Display small"
+  },
+  "font-size-5xl": {
+    "$value": "48px",
+    "$type": "dimension",
+    "$description": "Display medium"
+  },
+  "font-size-6xl": {
+    "$value": "60px",
+    "$type": "dimension",
+    "$description": "Display large"
+  },
+  "font-size-7xl": {
+    "$value": "80px",
+    "$type": "dimension",
+    "$description": "Logotype / hero display"
+  },
+  "font-line-height-none": {
+    "$value": "1",
+    "$type": "dimension",
+    "$description": "Tight \u2014 display headlines, logotype"
+  },
+  "font-line-height-tight": {
+    "$value": "1.1",
+    "$type": "dimension",
+    "$description": "Large display headings"
+  },
+  "font-line-height-snug": {
+    "$value": "1.25",
+    "$type": "dimension",
+    "$description": "Card titles, compact headings"
+  },
+  "font-line-height-normal": {
+    "$value": "1.4",
+    "$type": "dimension",
+    "$description": "Default UI text \u2014 buttons, labels"
+  },
+  "font-line-height-relaxed": {
+    "$value": "1.5",
+    "$type": "dimension",
+    "$description": "Body copy, descriptions"
+  },
+  "font-line-height-loose": {
+    "$value": "1.6",
+    "$type": "dimension",
+    "$description": "Long-form text, documentation"
+  },
+  "font-letter-spacing-tighter": {
+    "$value": "-0.05em",
+    "$type": "dimension",
+    "$description": "Large display \u2014 Fraunces 900 headings"
+  },
+  "font-letter-spacing-tight": {
+    "$value": "-0.02em",
+    "$type": "dimension",
+    "$description": "Medium display"
+  },
+  "font-letter-spacing-normal": {
+    "$value": "0",
+    "$type": "dimension",
+    "$description": "Default \u2014 body text"
+  },
+  "font-letter-spacing-wide": {
+    "$value": "0.06em",
+    "$type": "dimension",
+    "$description": "Labels, badge text"
+  },
+  "font-letter-spacing-wider": {
+    "$value": "0.08em",
+    "$type": "dimension",
+    "$description": "Small labels, overlines"
+  },
+  "font-letter-spacing-widest": {
+    "$value": "0.14em",
+    "$type": "dimension",
+    "$description": "Panel labels, eyebrow text"
+  },
+  "text-comment": {
+    "$value": "Semantic text style tokens \u2014 composite references for common patterns"
+  },
+  "text-display-xl-font-family": {
+    "$value": "{font.family.display}",
+    "$type": "dimension"
+  },
+  "text-display-xl-font-size": {
+    "$value": "{font.size.7xl}",
+    "$type": "dimension"
+  },
+  "text-display-xl-font-weight": {
+    "$value": "{font.weight.black}",
+    "$type": "dimension"
+  },
+  "text-display-xl-line-height": {
+    "$value": "{font.line-height.tight}",
+    "$type": "dimension"
+  },
+  "text-display-xl-letter-spacing": {
+    "$value": "{font.letter-spacing.tighter}",
+    "$type": "dimension"
+  },
+  "text-display-xl-comment": {
+    "$value": "Hero / logotype \u2014 Fraunces 900, 80px"
+  },
+  "text-display-lg-font-family": {
+    "$value": "{font.family.display}",
+    "$type": "dimension"
+  },
+  "text-display-lg-font-size": {
+    "$value": "{font.size.6xl}",
+    "$type": "dimension"
+  },
+  "text-display-lg-font-weight": {
+    "$value": "{font.weight.black}",
+    "$type": "dimension"
+  },
+  "text-display-lg-line-height": {
+    "$value": "{font.line-height.tight}",
+    "$type": "dimension"
+  },
+  "text-display-lg-letter-spacing": {
+    "$value": "{font.letter-spacing.tighter}",
+    "$type": "dimension"
+  },
+  "text-display-lg-comment": {
+    "$value": "Page display heading \u2014 Fraunces 900, 60px"
+  },
+  "text-display-md-font-family": {
+    "$value": "{font.family.display}",
+    "$type": "dimension"
+  },
+  "text-display-md-font-size": {
+    "$value": "{font.size.4xl}",
+    "$type": "dimension"
+  },
+  "text-display-md-font-weight": {
+    "$value": "{font.weight.black}",
+    "$type": "dimension"
+  },
+  "text-display-md-line-height": {
+    "$value": "{font.line-height.snug}",
+    "$type": "dimension"
+  },
+  "text-display-md-letter-spacing": {
+    "$value": "{font.letter-spacing.tight}",
+    "$type": "dimension"
+  },
+  "text-display-md-comment": {
+    "$value": "Section display \u2014 Fraunces 900, 36px"
+  },
+  "text-display-italic-font-family": {
+    "$value": "{font.family.display}",
+    "$type": "dimension"
+  },
+  "text-display-italic-font-size": {
+    "$value": "{font.size.4xl}",
+    "$type": "dimension"
+  },
+  "text-display-italic-font-weight": {
+    "$value": "{font.weight.light}",
+    "$type": "dimension"
+  },
+  "text-display-italic-font-style": {
+    "$value": "italic",
+    "$type": "dimension"
+  },
+  "text-display-italic-line-height": {
+    "$value": "{font.line-height.snug}",
+    "$type": "dimension"
+  },
+  "text-display-italic-comment": {
+    "$value": "Display accent \u2014 Fraunces 300 italic, raspberry color"
+  },
+  "text-heading-xl-font-family": {
+    "$value": "{font.family.display}",
+    "$type": "dimension"
+  },
+  "text-heading-xl-font-size": {
+    "$value": "{font.size.3xl}",
+    "$type": "dimension"
+  },
+  "text-heading-xl-font-weight": {
+    "$value": "{font.weight.black}",
+    "$type": "dimension"
+  },
+  "text-heading-xl-line-height": {
+    "$value": "{font.line-height.snug}",
+    "$type": "dimension"
+  },
+  "text-heading-xl-comment": {
+    "$value": "H1 equivalent \u2014 Fraunces 900, 30px"
+  },
+  "text-heading-lg-font-family": {
+    "$value": "{font.family.display}",
+    "$type": "dimension"
+  },
+  "text-heading-lg-font-size": {
+    "$value": "{font.size.2xl}",
+    "$type": "dimension"
+  },
+  "text-heading-lg-font-weight": {
+    "$value": "{font.weight.black}",
+    "$type": "dimension"
+  },
+  "text-heading-lg-line-height": {
+    "$value": "{font.line-height.snug}",
+    "$type": "dimension"
+  },
+  "text-heading-lg-comment": {
+    "$value": "H2 equivalent \u2014 Fraunces 900, 24px"
+  },
+  "text-heading-md-font-family": {
+    "$value": "{font.family.display}",
+    "$type": "dimension"
+  },
+  "text-heading-md-font-size": {
+    "$value": "{font.size.xl}",
+    "$type": "dimension"
+  },
+  "text-heading-md-font-weight": {
+    "$value": "{font.weight.black}",
+    "$type": "dimension"
+  },
+  "text-heading-md-line-height": {
+    "$value": "{font.line-height.normal}",
+    "$type": "dimension"
+  },
+  "text-heading-md-comment": {
+    "$value": "H3 equivalent \u2014 Fraunces 900, 20px"
+  },
+  "text-body-lg-font-family": {
+    "$value": "{font.family.body}",
+    "$type": "dimension"
+  },
+  "text-body-lg-font-size": {
+    "$value": "{font.size.lg}",
+    "$type": "dimension"
+  },
+  "text-body-lg-font-weight": {
+    "$value": "{font.weight.regular}",
+    "$type": "dimension"
+  },
+  "text-body-lg-line-height": {
+    "$value": "{font.line-height.relaxed}",
+    "$type": "dimension"
+  },
+  "text-body-lg-comment": {
+    "$value": "Lead body copy \u2014 DM Sans 400, 16px"
+  },
+  "text-body-md-font-family": {
+    "$value": "{font.family.body}",
+    "$type": "dimension"
+  },
+  "text-body-md-font-size": {
+    "$value": "{font.size.base}",
+    "$type": "dimension"
+  },
+  "text-body-md-font-weight": {
+    "$value": "{font.weight.regular}",
+    "$type": "dimension"
+  },
+  "text-body-md-line-height": {
+    "$value": "{font.line-height.relaxed}",
+    "$type": "dimension"
+  },
+  "text-body-md-comment": {
+    "$value": "Default body \u2014 DM Sans 400, 14px"
+  },
+  "text-body-sm-font-family": {
+    "$value": "{font.family.body}",
+    "$type": "dimension"
+  },
+  "text-body-sm-font-size": {
+    "$value": "{font.size.sm}",
+    "$type": "dimension"
+  },
+  "text-body-sm-font-weight": {
+    "$value": "{font.weight.regular}",
+    "$type": "dimension"
+  },
+  "text-body-sm-line-height": {
+    "$value": "{font.line-height.relaxed}",
+    "$type": "dimension"
+  },
+  "text-body-sm-comment": {
+    "$value": "Small body \u2014 DM Sans 400, 12px"
+  },
+  "text-label-lg-font-family": {
+    "$value": "{font.family.body}",
+    "$type": "dimension"
+  },
+  "text-label-lg-font-size": {
+    "$value": "{font.size.md}",
+    "$type": "dimension"
+  },
+  "text-label-lg-font-weight": {
+    "$value": "{font.weight.semibold}",
+    "$type": "dimension"
+  },
+  "text-label-lg-line-height": {
+    "$value": "{font.line-height.normal}",
+    "$type": "dimension"
+  },
+  "text-label-lg-comment": {
+    "$value": "Button text, input labels \u2014 DM Sans 600, 13px"
+  },
+  "text-label-sm-font-family": {
+    "$value": "{font.family.body}",
+    "$type": "dimension"
+  },
+  "text-label-sm-font-size": {
+    "$value": "{font.size.xs}",
+    "$type": "dimension"
+  },
+  "text-label-sm-font-weight": {
+    "$value": "{font.weight.semibold}",
+    "$type": "dimension"
+  },
+  "text-label-sm-line-height": {
+    "$value": "{font.line-height.normal}",
+    "$type": "dimension"
+  },
+  "text-label-sm-comment": {
+    "$value": "Small labels, badge text \u2014 DM Sans 600, 11px"
+  },
+  "text-overline-font-family": {
+    "$value": "{font.family.body}",
+    "$type": "dimension"
+  },
+  "text-overline-font-size": {
+    "$value": "{font.size.2xs}",
+    "$type": "dimension"
+  },
+  "text-overline-font-weight": {
+    "$value": "{font.weight.semibold}",
+    "$type": "dimension"
+  },
+  "text-overline-line-height": {
+    "$value": "{font.line-height.normal}",
+    "$type": "dimension"
+  },
+  "text-overline-letter-spacing": {
+    "$value": "{font.letter-spacing.widest}",
+    "$type": "dimension"
+  },
+  "text-overline-text-transform": {
+    "$value": "uppercase",
+    "$type": "dimension"
+  },
+  "text-overline-comment": {
+    "$value": "Panel labels, eyebrow text \u2014 DM Sans 600, 10px, uppercase"
+  },
+  "text-caption-font-family": {
+    "$value": "{font.family.body}",
+    "$type": "dimension"
+  },
+  "text-caption-font-size": {
+    "$value": "{font.size.xs}",
+    "$type": "dimension"
+  },
+  "text-caption-font-weight": {
+    "$value": "{font.weight.regular}",
+    "$type": "dimension"
+  },
+  "text-caption-line-height": {
+    "$value": "{font.line-height.normal}",
+    "$type": "dimension"
+  },
+  "text-caption-comment": {
+    "$value": "Helper text, descriptions, annotations"
+  },
+  "text-mono-font-family": {
+    "$value": "{font.family.mono}",
+    "$type": "dimension"
+  },
+  "text-mono-font-size": {
+    "$value": "{font.size.xs}",
+    "$type": "dimension"
+  },
+  "text-mono-font-weight": {
+    "$value": "{font.weight.regular}",
+    "$type": "dimension"
+  },
+  "text-mono-line-height": {
+    "$value": "{font.line-height.normal}",
+    "$type": "dimension"
+  },
+  "text-mono-comment": {
+    "$value": "Hex values, token names, code snippets"
+  }
+}

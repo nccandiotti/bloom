@@ -1,0 +1,118 @@
+{
+  "shadow-comment": {
+    "$value": "Elevation system. Shadows are warm-tinted (pull from ink base) rather than pure black. Color-tinted lift shadows use the raspberry/sea palette for interactive elements."
+  },
+  "shadow-none": {
+    "$value": "none",
+    "$type": "dimension",
+    "$description": "No shadow \u2014 flat surfaces"
+  },
+  "shadow-xs": {
+    "$value": "0 1px 2px rgba(28,26,21,0.04)",
+    "$type": "dimension",
+    "$description": "Hair \u2014 barely-there lift. Subtle borders on flat surfaces."
+  },
+  "shadow-sm": {
+    "$value": "0 1px 3px rgba(28,26,21,0.06), 0 1px 2px rgba(28,26,21,0.04)",
+    "$type": "dimension",
+    "$description": "Low \u2014 default card resting state, input default."
+  },
+  "shadow-md": {
+    "$value": "0 4px 12px rgba(28,26,21,0.08), 0 2px 4px rgba(28,26,21,0.04)",
+    "$type": "dimension",
+    "$description": "Medium \u2014 card hover, dropdowns, floating elements."
+  },
+  "shadow-lg": {
+    "$value": "0 8px 24px rgba(28,26,21,0.10), 0 4px 8px rgba(28,26,21,0.05)",
+    "$type": "dimension",
+    "$description": "High \u2014 toasts, popovers, context menus."
+  },
+  "shadow-xl": {
+    "$value": "0 16px 40px rgba(28,26,21,0.12), 0 8px 16px rgba(28,26,21,0.06)",
+    "$type": "dimension",
+    "$description": "Highest \u2014 modals, dialogs, full-screen overlays."
+  },
+  "shadow-lift-raspberry": {
+    "$value": "0 12px 32px rgba(212,57,107,0.18), 0 4px 8px rgba(28,26,21,0.06)",
+    "$type": "dimension",
+    "$description": "Color-tinted lift \u2014 primary button hover, active card hover."
+  },
+  "shadow-lift-sea": {
+    "$value": "0 12px 32px rgba(79,127,184,0.18), 0 4px 8px rgba(28,26,21,0.06)",
+    "$type": "dimension",
+    "$description": "Color-tinted lift \u2014 secondary button hover, sea-accented cards."
+  },
+  "shadow-lift-neutral": {
+    "$value": "0 12px 32px rgba(28,26,21,0.12), 0 4px 8px rgba(28,26,21,0.05)",
+    "$type": "dimension",
+    "$description": "Neutral lift \u2014 generic card hover without color tint."
+  },
+  "shadow-inner-pressed": {
+    "$value": "inset 0 2px 4px rgba(28,26,21,0.12)",
+    "$type": "dimension",
+    "$description": "Inner shadow \u2014 button pressed/active state."
+  },
+  "shadow-inner-input": {
+    "$value": "inset 0 1px 2px rgba(28,26,21,0.06)",
+    "$type": "dimension",
+    "$description": "Subtle inset \u2014 input fields at rest."
+  },
+  "shadow-focus-raspberry": {
+    "$value": "0 0 0 3px rgba(212,57,107,0.20)",
+    "$type": "dimension",
+    "$description": "Focus ring glow \u2014 primary action focus state. Use with 2px solid raspberry border."
+  },
+  "shadow-focus-sea": {
+    "$value": "0 0 0 3px rgba(79,127,184,0.20)",
+    "$type": "dimension",
+    "$description": "Focus ring glow \u2014 secondary action focus state."
+  },
+  "shadow-semantic-comment": {
+    "$value": "Named semantic shadow tokens for component use"
+  },
+  "shadow-semantic-card-rest": {
+    "$value": "{shadow.sm}",
+    "$type": "dimension",
+    "$description": "Card default resting state"
+  },
+  "shadow-semantic-card-hover": {
+    "$value": "{shadow.lift-raspberry}",
+    "$type": "dimension",
+    "$description": "Card hover \u2014 color-tinted lift"
+  },
+  "shadow-semantic-button-rest": {
+    "$value": "0 2px 8px rgba(212,57,107,0.30)",
+    "$type": "dimension",
+    "$description": "Primary button resting glow"
+  },
+  "shadow-semantic-button-hover": {
+    "$value": "0 8px 20px rgba(212,57,107,0.40)",
+    "$type": "dimension",
+    "$description": "Primary button hover glow"
+  },
+  "shadow-semantic-button-pressed": {
+    "$value": "{shadow.inner-pressed}",
+    "$type": "dimension",
+    "$description": "Primary button pressed state"
+  },
+  "shadow-semantic-toast": {
+    "$value": "{shadow.lg}",
+    "$type": "dimension",
+    "$description": "Toast notification elevation"
+  },
+  "shadow-semantic-dropdown": {
+    "$value": "{shadow.md}",
+    "$type": "dimension",
+    "$description": "Dropdown and popover elevation"
+  },
+  "shadow-semantic-modal": {
+    "$value": "{shadow.xl}",
+    "$type": "dimension",
+    "$description": "Modal dialog elevation"
+  },
+  "shadow-semantic-input-focus": {
+    "$value": "{shadow.focus-raspberry}",
+    "$type": "dimension",
+    "$description": "Input focus ring spread"
+  }
+}
