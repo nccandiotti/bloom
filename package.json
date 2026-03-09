@@ -1,0 +1,11 @@
+{
+  "name": "bloom-monorepo",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "convert:tokens": "python scripts/convert_tokens.py bloom-foundations/tokens && python scripts/convert_tokens.py bloom-foundations-2/tokens"
+  },
+  "volta": {
+    "node": "22.22.1"
+  }
+}
