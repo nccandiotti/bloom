@@ -1,0 +1,46 @@
+{
+  "name": "@bloom/foundations",
+  "version": "1.0.0",
+  "description": "Design tokens for the Bloom Design System — color, typography, spacing, radius, shadow, motion, and z-index.",
+  "license": "MIT",
+  "main": "dist/tokens.js",
+  "module": "dist/tokens.js",
+  "types": "dist/tokens.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/tokens.js",
+      "types": "./dist/tokens.d.ts"
+    },
+    "./css": "./dist/tokens.css",
+    "./css/semantic": "./dist/tokens.semantic.css",
+    "./css/primitive": "./dist/tokens.primitive.css",
+    "./scss": "./dist/tokens.scss",
+    "./json": "./dist/tokens.json"
+  },
+  "files": [
+    "dist/",
+    "tokens/",
+    "style-dictionary.config.js",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "style-dictionary build --config style-dictionary.config.js",
+    "dev": "style-dictionary build --config style-dictionary.config.js --watch",
+    "clean": "rm -rf dist",
+    "prebuild": "npm run clean"
+  },
+  "devDependencies": {
+    "style-dictionary": "^3.9.0"
+  },
+  "keywords": [
+    "design-tokens",
+    "design-system",
+    "bloom-ds",
+    "css-variables",
+    "css-custom-properties",
+    "style-dictionary",
+    "stenciljs",
+    "wcag",
+    "accessibility"
+  ]
+}

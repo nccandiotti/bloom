@@ -1,0 +1,115 @@
+{
+  "motion": {
+    "comment": "Motion system. Bloom DS uses spring-based easing for interactive elements to give a warm, physical feel. Linear/ease-out for utilitarian transitions.",
+
+    "duration": {
+      "instant":   { "value": "0ms",   "comment": "No transition — state changes that should feel immediate" },
+      "fast":      { "value": "100ms", "comment": "Micro — hover color changes, opacity flickers" },
+      "quick":     { "value": "150ms", "comment": "Quick — button state changes, toggle" },
+      "normal":    { "value": "200ms", "comment": "Default — most UI transitions" },
+      "moderate":  { "value": "250ms", "comment": "Moderate — card hover lift, tab switches" },
+      "slow":      { "value": "350ms", "comment": "Deliberate — modals entering, drawers" },
+      "slower":    { "value": "400ms", "comment": "Slow — toast entrance animation" },
+      "crawl":     { "value": "500ms", "comment": "Very slow — page transitions, skeleton shimmer" }
+    },
+
+    "easing": {
+      "linear":       { "value": "linear",                          "comment": "No easing — progress bars, shimmer" },
+      "ease-in":      { "value": "cubic-bezier(0.4, 0, 1, 1)",     "comment": "Accelerate — elements exiting" },
+      "ease-out":     { "value": "cubic-bezier(0, 0, 0.2, 1)",     "comment": "Decelerate — elements entering" },
+      "ease-in-out":  { "value": "cubic-bezier(0.4, 0, 0.2, 1)",   "comment": "Standard — generic smooth transitions" },
+      "spring":       { "value": "cubic-bezier(0.34, 1.56, 0.64, 1)", "comment": "Spring — buttons, cards, interactive hover. Slight overshoot for physical feel." },
+      "spring-soft":  { "value": "cubic-bezier(0.34, 1.20, 0.64, 1)", "comment": "Soft spring — cards, panels. Less overshoot than full spring." },
+      "spring-snappy":{ "value": "cubic-bezier(0.34, 1.80, 0.64, 1)", "comment": "Snappy spring — icon buttons, small elements. More bounce." },
+      "bounce":       { "value": "cubic-bezier(0.68, -0.55, 0.27, 1.55)", "comment": "Bounce — decorative motion, celebration states" }
+    },
+
+    "semantic": {
+      "comment": "Named semantic motion tokens — use these in components",
+
+      "button-hover": {
+        "duration": { "value": "{motion.duration.quick}" },
+        "easing":   { "value": "{motion.easing.spring}" },
+        "comment": "Button lift on hover — translateY(-2px) with spring"
+      },
+
+      "button-press": {
+        "duration": { "value": "{motion.duration.fast}" },
+        "easing":   { "value": "{motion.easing.ease-in}" },
+        "comment": "Button press — fast snap back down"
+      },
+
+      "card-hover": {
+        "duration": { "value": "{motion.duration.moderate}" },
+        "easing":   { "value": "{motion.easing.spring-soft}" },
+        "comment": "Card lift on hover — translateY(-4px) with soft spring"
+      },
+
+      "toast-enter": {
+        "duration": { "value": "{motion.duration.slower}" },
+        "easing":   { "value": "{motion.easing.spring}" },
+        "comment": "Toast entrance — translateY(12px) + scale(0.96) → rest"
+      },
+
+      "toast-exit": {
+        "duration": { "value": "{motion.duration.normal}" },
+        "easing":   { "value": "{motion.easing.ease-in}" },
+        "comment": "Toast dismissal — fade + translate up"
+      },
+
+      "modal-enter": {
+        "duration": { "value": "{motion.duration.slow}" },
+        "easing":   { "value": "{motion.easing.spring-soft}" },
+        "comment": "Modal entrance — scale(0.96) + fade"
+      },
+
+      "modal-exit": {
+        "duration": { "value": "{motion.duration.normal}" },
+        "easing":   { "value": "{motion.easing.ease-in}" },
+        "comment": "Modal exit — scale(0.96) + fade"
+      },
+
+      "accordion": {
+        "duration": { "value": "{motion.duration.normal}" },
+        "easing":   { "value": "{motion.easing.ease-in-out}" },
+        "comment": "Accordion expand/collapse — height transition"
+      },
+
+      "toggle": {
+        "duration": { "value": "{motion.duration.quick}" },
+        "easing":   { "value": "{motion.easing.spring}" },
+        "comment": "Toggle thumb slide + background color change"
+      },
+
+      "tab-switch": {
+        "duration": { "value": "{motion.duration.moderate}" },
+        "easing":   { "value": "{motion.easing.ease-out}" },
+        "comment": "Tab active indicator slide"
+      },
+
+      "focus-ring": {
+        "duration": { "value": "{motion.duration.quick}" },
+        "easing":   { "value": "{motion.easing.ease-out}" },
+        "comment": "Focus ring appearance"
+      },
+
+      "icon-hover": {
+        "duration": { "value": "{motion.duration.quick}" },
+        "easing":   { "value": "{motion.easing.spring-snappy}" },
+        "comment": "Icon button hover — slight rotate + lift"
+      },
+
+      "skeleton": {
+        "duration": { "value": "1500ms" },
+        "easing":   { "value": "{motion.easing.linear}" },
+        "comment": "Skeleton loading shimmer — infinite loop"
+      }
+    },
+
+    "reduce-motion": {
+      "comment": "Respect prefers-reduced-motion. When enabled, replace spring/bounce with instant or fast linear transitions.",
+      "duration-override": { "value": "{motion.duration.fast}",   "comment": "Max duration when reduced motion is preferred" },
+      "easing-override":   { "value": "{motion.easing.linear}",   "comment": "Easing override — no spring or bounce" }
+    }
+  }
+}

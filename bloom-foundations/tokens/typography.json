@@ -1,0 +1,192 @@
+{
+  "font": {
+    "family": {
+      "display": {
+        "value": "'Fraunces', Georgia, serif",
+        "comment": "Display typeface — used for headings, large numbers, logotype. Optical size range 9-144."
+      },
+      "body": {
+        "value": "'DM Sans', system-ui, -apple-system, sans-serif",
+        "comment": "Body typeface — used for all UI text, labels, body copy."
+      },
+      "mono": {
+        "value": "'Courier New', 'Courier', monospace",
+        "comment": "Monospace — used for hex values, code snippets, token names."
+      }
+    },
+
+    "weight": {
+      "light":    { "value": "300", "comment": "Display italic / Fraunces light italic" },
+      "regular":  { "value": "400", "comment": "Body copy default" },
+      "medium":   { "value": "500", "comment": "Slightly emphasized body text" },
+      "semibold": { "value": "600", "comment": "Labels, overlines, button text" },
+      "bold":     { "value": "700", "comment": "Strong emphasis — reserved" },
+      "black":    { "value": "900", "comment": "Display headings — Fraunces 900" }
+    },
+
+    "size": {
+      "comment": "Base unit: 16px. Scale uses a 1.25 (Major Third) ratio.",
+      "2xs":  { "value": "10px", "comment": "Micro labels, badges, overlines" },
+      "xs":   { "value": "11px", "comment": "Caption, helper text, annotation" },
+      "sm":   { "value": "12px", "comment": "Small body, secondary labels" },
+      "md":   { "value": "13px", "comment": "Default UI text — buttons, inputs, descriptions" },
+      "base": { "value": "14px", "comment": "Primary body text" },
+      "lg":   { "value": "16px", "comment": "Large body, lead copy" },
+      "xl":   { "value": "20px", "comment": "Small display / subtitle" },
+      "2xl":  { "value": "24px", "comment": "Section heading" },
+      "3xl":  { "value": "30px", "comment": "Page heading" },
+      "4xl":  { "value": "36px", "comment": "Display small" },
+      "5xl":  { "value": "48px", "comment": "Display medium" },
+      "6xl":  { "value": "60px", "comment": "Display large" },
+      "7xl":  { "value": "80px", "comment": "Logotype / hero display" }
+    },
+
+    "line-height": {
+      "none":     { "value": "1",    "comment": "Tight — display headlines, logotype" },
+      "tight":    { "value": "1.1",  "comment": "Large display headings" },
+      "snug":     { "value": "1.25", "comment": "Card titles, compact headings" },
+      "normal":   { "value": "1.4",  "comment": "Default UI text — buttons, labels" },
+      "relaxed":  { "value": "1.5",  "comment": "Body copy, descriptions" },
+      "loose":    { "value": "1.6",  "comment": "Long-form text, documentation" }
+    },
+
+    "letter-spacing": {
+      "tighter":  { "value": "-0.05em", "comment": "Large display — Fraunces 900 headings" },
+      "tight":    { "value": "-0.02em", "comment": "Medium display" },
+      "normal":   { "value": "0",       "comment": "Default — body text" },
+      "wide":     { "value": "0.06em",  "comment": "Labels, badge text" },
+      "wider":    { "value": "0.08em",  "comment": "Small labels, overlines" },
+      "widest":   { "value": "0.14em",  "comment": "Panel labels, eyebrow text" }
+    }
+  },
+
+  "text": {
+    "comment": "Semantic text style tokens — composite references for common patterns",
+
+    "display-xl": {
+      "font-family":     { "value": "{font.family.display}" },
+      "font-size":       { "value": "{font.size.7xl}" },
+      "font-weight":     { "value": "{font.weight.black}" },
+      "line-height":     { "value": "{font.line-height.tight}" },
+      "letter-spacing":  { "value": "{font.letter-spacing.tighter}" },
+      "comment": "Hero / logotype — Fraunces 900, 80px"
+    },
+
+    "display-lg": {
+      "font-family":     { "value": "{font.family.display}" },
+      "font-size":       { "value": "{font.size.6xl}" },
+      "font-weight":     { "value": "{font.weight.black}" },
+      "line-height":     { "value": "{font.line-height.tight}" },
+      "letter-spacing":  { "value": "{font.letter-spacing.tighter}" },
+      "comment": "Page display heading — Fraunces 900, 60px"
+    },
+
+    "display-md": {
+      "font-family":     { "value": "{font.family.display}" },
+      "font-size":       { "value": "{font.size.4xl}" },
+      "font-weight":     { "value": "{font.weight.black}" },
+      "line-height":     { "value": "{font.line-height.snug}" },
+      "letter-spacing":  { "value": "{font.letter-spacing.tight}" },
+      "comment": "Section display — Fraunces 900, 36px"
+    },
+
+    "display-italic": {
+      "font-family":     { "value": "{font.family.display}" },
+      "font-size":       { "value": "{font.size.4xl}" },
+      "font-weight":     { "value": "{font.weight.light}" },
+      "font-style":      { "value": "italic" },
+      "line-height":     { "value": "{font.line-height.snug}" },
+      "comment": "Display accent — Fraunces 300 italic, raspberry color"
+    },
+
+    "heading-xl": {
+      "font-family":     { "value": "{font.family.display}" },
+      "font-size":       { "value": "{font.size.3xl}" },
+      "font-weight":     { "value": "{font.weight.black}" },
+      "line-height":     { "value": "{font.line-height.snug}" },
+      "comment": "H1 equivalent — Fraunces 900, 30px"
+    },
+
+    "heading-lg": {
+      "font-family":     { "value": "{font.family.display}" },
+      "font-size":       { "value": "{font.size.2xl}" },
+      "font-weight":     { "value": "{font.weight.black}" },
+      "line-height":     { "value": "{font.line-height.snug}" },
+      "comment": "H2 equivalent — Fraunces 900, 24px"
+    },
+
+    "heading-md": {
+      "font-family":     { "value": "{font.family.display}" },
+      "font-size":       { "value": "{font.size.xl}" },
+      "font-weight":     { "value": "{font.weight.black}" },
+      "line-height":     { "value": "{font.line-height.normal}" },
+      "comment": "H3 equivalent — Fraunces 900, 20px"
+    },
+
+    "body-lg": {
+      "font-family":     { "value": "{font.family.body}" },
+      "font-size":       { "value": "{font.size.lg}" },
+      "font-weight":     { "value": "{font.weight.regular}" },
+      "line-height":     { "value": "{font.line-height.relaxed}" },
+      "comment": "Lead body copy — DM Sans 400, 16px"
+    },
+
+    "body-md": {
+      "font-family":     { "value": "{font.family.body}" },
+      "font-size":       { "value": "{font.size.base}" },
+      "font-weight":     { "value": "{font.weight.regular}" },
+      "line-height":     { "value": "{font.line-height.relaxed}" },
+      "comment": "Default body — DM Sans 400, 14px"
+    },
+
+    "body-sm": {
+      "font-family":     { "value": "{font.family.body}" },
+      "font-size":       { "value": "{font.size.sm}" },
+      "font-weight":     { "value": "{font.weight.regular}" },
+      "line-height":     { "value": "{font.line-height.relaxed}" },
+      "comment": "Small body — DM Sans 400, 12px"
+    },
+
+    "label-lg": {
+      "font-family":     { "value": "{font.family.body}" },
+      "font-size":       { "value": "{font.size.md}" },
+      "font-weight":     { "value": "{font.weight.semibold}" },
+      "line-height":     { "value": "{font.line-height.normal}" },
+      "comment": "Button text, input labels — DM Sans 600, 13px"
+    },
+
+    "label-sm": {
+      "font-family":     { "value": "{font.family.body}" },
+      "font-size":       { "value": "{font.size.xs}" },
+      "font-weight":     { "value": "{font.weight.semibold}" },
+      "line-height":     { "value": "{font.line-height.normal}" },
+      "comment": "Small labels, badge text — DM Sans 600, 11px"
+    },
+
+    "overline": {
+      "font-family":     { "value": "{font.family.body}" },
+      "font-size":       { "value": "{font.size.2xs}" },
+      "font-weight":     { "value": "{font.weight.semibold}" },
+      "line-height":     { "value": "{font.line-height.normal}" },
+      "letter-spacing":  { "value": "{font.letter-spacing.widest}" },
+      "text-transform":  { "value": "uppercase" },
+      "comment": "Panel labels, eyebrow text — DM Sans 600, 10px, uppercase"
+    },
+
+    "caption": {
+      "font-family":     { "value": "{font.family.body}" },
+      "font-size":       { "value": "{font.size.xs}" },
+      "font-weight":     { "value": "{font.weight.regular}" },
+      "line-height":     { "value": "{font.line-height.normal}" },
+      "comment": "Helper text, descriptions, annotations"
+    },
+
+    "mono": {
+      "font-family":     { "value": "{font.family.mono}" },
+      "font-size":       { "value": "{font.size.xs}" },
+      "font-weight":     { "value": "{font.weight.regular}" },
+      "line-height":     { "value": "{font.line-height.normal}" },
+      "comment": "Hex values, token names, code snippets"
+    }
+  }
+}

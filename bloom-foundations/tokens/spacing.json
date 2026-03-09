@@ -1,0 +1,60 @@
+{
+  "spacing": {
+    "comment": "Base unit: 4px. All values are multiples of 4 for consistent grid alignment.",
+
+    "0":   { "value": "0px",   "comment": "None" },
+    "px":  { "value": "1px",   "comment": "Hair — borders, 1px offsets" },
+    "0-5": { "value": "2px",   "comment": "Micro — tight padding inside small chips" },
+    "1":   { "value": "4px",   "comment": "XS — icon gaps, inline spacing" },
+    "2":   { "value": "8px",   "comment": "SM — compact padding, small gaps" },
+    "3":   { "value": "12px",  "comment": "MD — default inline padding" },
+    "4":   { "value": "16px",  "comment": "LG — standard component padding" },
+    "5":   { "value": "20px",  "comment": "XL — generous component padding" },
+    "6":   { "value": "24px",  "comment": "2XL — section padding, card padding" },
+    "7":   { "value": "28px",  "comment": "3XL — large gaps between groups" },
+    "8":   { "value": "32px",  "comment": "4XL — section gaps" },
+    "9":   { "value": "36px",  "comment": "5XL" },
+    "10":  { "value": "40px",  "comment": "6XL — large section spacing" },
+    "11":  { "value": "44px",  "comment": "7XL — touch target minimum" },
+    "12":  { "value": "48px",  "comment": "8XL — header padding, large section gaps" },
+    "14":  { "value": "56px",  "comment": "9XL" },
+    "16":  { "value": "64px",  "comment": "10XL — major section spacing" },
+    "20":  { "value": "80px",  "comment": "11XL — hero section padding" },
+    "24":  { "value": "96px",  "comment": "12XL" },
+    "28":  { "value": "112px", "comment": "13XL" },
+    "32":  { "value": "128px", "comment": "14XL — max content padding" },
+
+    "semantic": {
+      "comment": "Named semantic spacing tokens — preferred over raw scale in components",
+
+      "component": {
+        "padding-xs":      { "value": "{spacing.2}",  "comment": "Tight component padding — badges, chips" },
+        "padding-sm":      { "value": "{spacing.3}",  "comment": "Small component padding — small buttons" },
+        "padding-md":      { "value": "{spacing.4}",  "comment": "Default component padding — buttons, inputs" },
+        "padding-lg":      { "value": "{spacing.5}",  "comment": "Large component padding — large buttons, cards" },
+        "gap-xs":          { "value": "{spacing.1}",  "comment": "Icon-to-text gap, inline element gap" },
+        "gap-sm":          { "value": "{spacing.2}",  "comment": "Small internal gaps" },
+        "gap-md":          { "value": "{spacing.3}",  "comment": "Default internal gaps — toast icon gap" },
+        "gap-lg":          { "value": "{spacing.4}",  "comment": "Component-to-component gap" }
+      },
+
+      "layout": {
+        "section-gap-sm":  { "value": "{spacing.8}",  "comment": "Small section spacing" },
+        "section-gap-md":  { "value": "{spacing.12}", "comment": "Default section spacing" },
+        "section-gap-lg":  { "value": "{spacing.16}", "comment": "Large section spacing" },
+        "page-padding":    { "value": "{spacing.8}",  "comment": "Default page horizontal padding" },
+        "page-padding-lg": { "value": "{spacing.12}", "comment": "Large viewport page padding (your 60px panels)" },
+        "panel-padding":   { "value": "{spacing.6}",  "comment": "Panel and card internal padding" },
+        "grid-gap":        { "value": "{spacing.4}",  "comment": "Default grid gap — 16px" },
+        "grid-gap-lg":     { "value": "{spacing.6}",  "comment": "Large grid gap — 24px" }
+      },
+
+      "touch": {
+        "target-min":      { "value": "{spacing.11}", "comment": "44px — WCAG 2.5.5 minimum touch target" },
+        "target-sm":       { "value": "{spacing.8}",  "comment": "32px — small icon button" },
+        "target-md":       { "value": "{spacing.11}", "comment": "44px — default interactive target" },
+        "target-lg":       { "value": "{spacing.12}", "comment": "48px — large touch target" }
+      }
+    }
+  }
+}

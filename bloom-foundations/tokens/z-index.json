@@ -1,0 +1,16 @@
+{
+  "z-index": {
+    "comment": "Z-index scale. Named layers prevent stacking context conflicts across micro-frontends — critical for your 40+ MFE architecture.",
+
+    "below":     { "value": "-1",   "comment": "Below normal flow — background decorative elements" },
+    "base":      { "value": "0",    "comment": "Default document flow" },
+    "raised":    { "value": "1",    "comment": "Slightly raised — card hover lift" },
+    "dropdown":  { "value": "100",  "comment": "Dropdown menus, select popovers" },
+    "sticky":    { "value": "200",  "comment": "Sticky headers, floating toolbars" },
+    "overlay":   { "value": "300",  "comment": "Page overlays, drawer backdrops" },
+    "modal":     { "value": "400",  "comment": "Modal dialogs, full-screen overlays" },
+    "toast":     { "value": "500",  "comment": "Toast notifications — above modals" },
+    "tooltip":   { "value": "600",  "comment": "Tooltips — always on top" },
+    "skip-link": { "value": "9999", "comment": "Accessibility skip navigation link — must always be topmost" }
+  }
+}
